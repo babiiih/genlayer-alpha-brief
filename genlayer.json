@@ -1,0 +1,7 @@
+{
+  "project_name": "alpha-brief",
+  "description": "AI Daily Alpha Brief - Crypto news & sentiment on-chain",
+  "contracts": [
+    "contracts/alpha_brief.py"
+  ]
+}
